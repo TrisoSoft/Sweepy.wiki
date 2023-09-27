@@ -1,0 +1,1 @@
+We completely understand why you may be questioning this, and we would like to let you know that we're currently planning to work on a software update that will add a key to the registry which will allow Sweepy to skip the tutorial.
